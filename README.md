@@ -1,4 +1,5 @@
-# e_hive_biz
+# E-HIVE BIZ
+WHERE YOUTH BUSINESS GROW TOGETHER
 
 A new Flutter project.
 
